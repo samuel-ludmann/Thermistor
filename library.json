@@ -1,0 +1,28 @@
+{
+  "name": "Thermistor",
+  "version": "1.0.0",
+  "description": "A simple thermistor helper library using the Beta model to compute temperature from ADC readings.",
+  "keywords": [
+    "thermistor",
+    "temperature",
+    "sensor"
+  ],
+  "authors": [
+    {
+      "name": "Samuel L",
+      "email": ""
+    }
+  ],
+  "license": "CDF",
+  "frameworks": "arduino",
+  "platforms": [],
+  "headers": [
+    "Thermistance.h"
+  ],
+  "build": {
+    "srcFilter": [
+      "+<*.cpp>",
+      "+<*.h>"
+    ]
+  }
+}
