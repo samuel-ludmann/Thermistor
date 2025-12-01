@@ -25,7 +25,10 @@ No additional dependencies are required.
 
 ### Create a Thermistor Object
 
-`// Parameters: Rref (Ohms), R0 (Ohms), Beta (K), ADC bits, Vcc (V), T0 (K)  Thermistor thermistor(10000, 10000, 3950, 10, 5, 298.15);` 
+```cpp
+// Parameters: Rref (Ohms), R0 (Ohms), Beta (K), ADC bits, Vcc (V), T0 (K)
+Thermistor thermistor(10000, 10000, 3950, 10, 5, 298.15);
+```
 
 -   `Rref` – Fixed reference resistor in the voltage divider.
     
