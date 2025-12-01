@@ -18,7 +18,6 @@
       "email": "samuel.ludmann@cdfnancy.fr"
     }
   ],
-  "license": "CDF",
   "frameworks": "arduino",
   "platforms": [],
   "headers": [
